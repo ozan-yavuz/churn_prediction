@@ -1,0 +1,9 @@
+step,feature,family
+1,count_of_consecutive_purchase_runs_lt_86_last_93d,purchase_run_lt
+2,n_purchase_days_last_30d,purchase_day_window
+3,count_of_consecutive_purchase_runs_lt_169_last_187d,purchase_run_lt
+4,purchases_last_16d,purchase_window
+5,HH_COMP_DESC,demographic
+6,purchases_last_124d,purchase_window
+7,favorite_store_top2_score_last_9d,profile_top2_score
+8,INCOME_DESC,demographic
